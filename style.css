@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "mont serrat", sans-serif;
+    scroll-behavior: smooth;
+    
+}
+
+
+:root{
+    font-size: 62.5%;
+}
+
+body{
+    font-size: 1.6rem;
+}
+
+header{
+    background-color: oklch(80.8% 0.114 19.571);
+    color: #fff;
+   padding-block: 2rem;
+   position: fixed;
+   width: 100%;
+   
+}
+
+.header-conteiner{
+    max-width: 120rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+
+    ul {
+        display: flex;
+        gap: 5rem;
+        list-style: none;
+    }
+
+    a {
+    color: #fff;
+    text-decoration: none;
+}
+
+    a:hover{
+        transform: scale(1.1);
+        font-weight: bold;
+        transition: ease-in-out .4s;
+    }
+
+}
+
+main{
+    background-color: oklch(89.2% 0.058 10.001);
+    min-height: calc(100svh - 11.8rem);
+    padding-block: 15.8rem  4rem;
+   
+}
+
+.main-conteiner{
+    max-width: 120rem;
+    margin: 0 auto;
+    line-height: 2.3rem;
+
+    section{
+        margin-bottom: 4rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+        div{
+            width: 6rem;
+            width: 6rem;
+            background-color: oklch(13% 0.028 261.692);
+            margin-bottom: 1rem;
+        }
+
+        .vermelho{
+            background-color:oklch(57.7% 0.245 27.325) ;
+        }
+    }
+
+    h2{
+        text-align: center;
+        margin-bottom: 2rem;
+
+}
+
+p{
+    max-width: 60rem;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.bandeira-japao{
+    background-color: #fff;
+    width:30rem ;
+    height: 20rem;
+}
+
+.circulo-vermelho{
+    background-color: red;
+    width: 20rem;
+    height: 20rem;
+    border-radius: 50% ;
+}
+}
+
+
